@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Winter Experience | Sinta a Magia do Inverno</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header role="banner">
+        <nav aria-label="Navegação Principal" class="container">
+            <div class="logo">WINTER<span>CO</span></div>
+            <div class="accessibility-controls">
+                <button onclick="changeFontSize('increase')" aria-label="Aumentar fonte">A+</button>
+                <button onclick="changeFontSize('decrease')" aria-label="Diminuir fonte">A-</button>
+                <button onclick="toggleContrast()" aria-label="Alternar Alto Contraste">
+                    <span class="icon-contrast"></span> Contrast
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero fade-in" aria-labelledby="hero-title">
+            <div class="container">
+                <h1 id="hero-title">Abrace o aconchego da estação</h1>
+                <p>Descubra destinos gelados e experiências térmicas inesquecíveis.</p>
+                <a href="#destinos" class="btn-primary">Explorar Agora</a>
+            </div>
+        </section>
+
+        <section id="destinos" class="section container" aria-labelledby="destinos-title">
+            <h2 id="destinos-title">Destinos Populares</h2>
+            <div id="gallery-container" class="grid-layout">
+                </div>
+        </section>
+
+        <section id="atividades" class="section bg-alt" aria-labelledby="atividades-title">
+            <div class="container">
+                <h2 id="atividades-title">O que fazer</h2>
+                <div class="carousel" role="region" aria-roledescription="carousel">
+                    <div class="carousel-track" id="carousel-track">
+                        </div>
+                    <div class="carousel-nav">
+                        <button class="prev" aria-label="Slide anterior">❮</button>
+                        <button class="next" aria-label="Próximo slide">❯</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="section container" aria-labelledby="faq-title">
+            <h2 id="faq-title">Dúvidas Frequentes</h2>
+            <div id="faq-container" class="accordion-group">
+                </div>
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        <div class="container">
+            <p>&copy; 2024 Winter Experience. Feito com foco em acessibilidade.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
