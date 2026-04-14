@@ -1,0 +1,81 @@
+/* --- VARIÁVEIS E TOKENS --- */
+:root {
+    --primary: #2c3e50;
+    --secondary: #3498db;
+    --accent: #ecf0f1;
+    --bg-body: #ffffff;
+    --bg-alt: #f4f7f6;
+    --text-main: #333333;
+    --radius: 8px;
+    --spacing: 2rem;
+    --transition: all 0.3s ease;
+    font-size: 16px;
+}
+
+/* --- MODO ALTO CONTRASTE --- */
+body.high-contrast {
+    --primary: #000;
+    --secondary: #ffff00;
+    --bg-body: #000;
+    --bg-alt: #1a1a1a;
+    --text-main: #fff;
+    --accent: #fff;
+}
+
+/* --- RESET & BASE --- */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { 
+    font-family: 'Segoe UI', Tahoma, sans-serif; 
+    line-height: 1.6; 
+    background-color: var(--bg-body); 
+    color: var(--text-main);
+    transition: var(--transition);
+}
+
+.container { max-width: 1200px; margin: 0 auto; padding: 0 var(--spacing); }
+.section { padding: 4rem 0; }
+
+/* --- HEADER & CONTROLS --- */
+header { background: var(--primary); color: white; padding: 1rem 0; position: sticky; top: 0; z-index: 100; }
+nav { display: flex; justify-content: space-between; align-items: center; }
+.accessibility-controls button {
+    background: var(--secondary); border: none; color: white; padding: 0.5rem; 
+    margin-left: 0.5rem; cursor: pointer; border-radius: 4px; font-weight: bold;
+}
+
+/* --- GRID LAYOUT (Edite o número de colunas aqui) --- */
+.grid-layout {
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* Responsivo */
+}
+
+/* --- CARDS --- */
+.card {
+    background: var(--bg-alt);
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+}
+.card:hover { transform: translateY(-5px); }
+.card-content { padding: 1.5rem; }
+
+/* --- CARROSSEL --- */
+.carousel { position: relative; overflow: hidden; width: 100%; }
+.carousel-track { display: flex; transition: transform 0.5s ease-in-out; }
+.carousel-item { min-width: 100%; padding: 2rem; text-align: center; background: var(--secondary); color: white; border-radius: var(--radius); }
+
+/* --- ACORDEÃO --- */
+.accordion-item { border-bottom: 1px solid #ddd; }
+.accordion-header { 
+    width: 100%; padding: 1rem; text-align: left; background: none; border: none;
+    font-weight: bold; cursor: pointer; display: flex; justify-content: space-between;
+    color: var(--text-main);
+}
+.accordion-content { max-height: 0; overflow: hidden; transition: max-height 0.3s ease-out; }
+.accordion-content.active { max-height: 200px; padding: 1rem; }
+
+/* --- ANIMAÇÃO SCROLL REVEAL --- */
+.fade-in { opacity: 0; transform: translateY(30px); transition: 0.8s all ease; }
+.fade-in.visible { opacity: 1; transform: translateY(0); }
